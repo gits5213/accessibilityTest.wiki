@@ -12,3 +12,10 @@ When it comes to accessibility, there are four key principles to keep in mind: p
 
 By keeping these four principles in mind, you can ensure that your site or application is accessible to all users.
 
+WAI-ARIA => Web Accessibility Initiative – Accessible Rich Internet Applications
+WCAG => Web Content Accessibility Guidelines
+W3C => World Wide Web Consortium
+SRAT => Seizure Risk Analysis Tool
+JAWS => Job Access With Speech
+NVDA => NonVisual Desktop Access
+TTS => text-to-speech
